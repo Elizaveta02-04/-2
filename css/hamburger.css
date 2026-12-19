@@ -1,0 +1,165 @@
+
+/* =================================
+   МОБИЛЬНОЕ МЕНЮ VOICELAB
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+/* По умолчанию мобильная шапка скрыта */
+
+.top-nav {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 65px;
+    padding: 10px 20px;
+    background-color: #421C28;
+}
+
+/* Логотип */
+
+.top-nav .logo {
+    color: #EDE5DB;
+    font-family: "Главный", sans-serif;
+    font-size: 28px;
+    text-decoration: none;
+}
+
+/* Список меню */
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu > li {
+    margin: 0 1rem;
+}
+
+/* Переключатель */
+
+#menu-toggle {
+    display: none;
+}
+
+/* Кнопка гамбургера */
+
+.menu-button-container {
+    display: none;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-button,
+.menu-button::before,
+.menu-button::after {
+    display: block;
+    position: absolute;
+    width: 25px;
+    height: 2px;
+    background-color: #EDE5DB;
+    transition: transform 0.3s ease;
+}
+
+.menu-button::before {
+    content: "";
+    margin-top: -8px;
+}
+
+.menu-button::after {
+    content: "";
+    margin-top: 8px;
+}
+
+/* =================================
+   МОБИЛЬНАЯ ВЕРСИЯ
+================================= */
+
+@media (max-width: 800px) {
+
+    /* Скрываем компьютерную шапку */
+
+    .header {
+        display: none;
+    }
+
+    /* Мобильная шапка */
+
+    .top-nav {
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+    }
+
+    /* Показываем гамбургер */
+
+    .menu-button-container {
+        display: flex;
+    }
+
+    /* Выпадающее меню */
+
+    .top-nav .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        padding: 10px 20px;
+        background-color: #421C28;
+    }
+
+    /* Показываем меню при нажатии */
+
+    #menu-toggle:checked ~ .menu {
+        display: flex;
+    }
+
+    .top-nav .menu li {
+        padding: 12px 0;
+        border-top: 1px solid #642B3A;
+        margin: 0;
+    }
+
+    .top-nav .menu a {
+        color: #F8F5F0;
+        font-size: 14px;
+        text-decoration: none;
+    }
+
+    /* Анимация гамбургера */
+
+    #menu-toggle:checked + .menu-button-container .menu-button {
+        background-color: transparent;
+    }
+
+    #menu-toggle:checked + .menu-button-container .menu-button::before {
+        margin-top: 0;
+        transform: rotate(45deg);
+    }
+
+    #menu-toggle:checked + .menu-button-container .menu-button::after {
+        margin-top: 0;
+        transform: rotate(-45deg);
+    }
+
+    /* Отступ для мобильной шапки */
+
+    body {
+        padding-top: 65px;
+    }
+}

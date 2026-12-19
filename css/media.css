@@ -1,0 +1,522 @@
+
+
+/* =========================================
+   АДАПТИВНОСТЬ САЙТА VOICELAB
+========================================= */
+
+
+/* =========================================
+   ПЛАНШЕТЫ И НЕБОЛЬШИЕ НОУТБУКИ
+========================================= */
+
+@media (max-width: 1100px) {
+
+    /* Первый экран */
+
+    .hero {
+        gap: 35px;
+        padding: 70px 35px;
+    }
+
+    .hero__content h1 {
+        font-size: 46px;
+    }
+
+    .hero__image img {
+        height: 400px;
+    }
+
+    /* О студии */
+
+    .about-simple {
+        padding: 70px 35px;
+    }
+
+    .about-simple__content {
+        gap: 40px;
+    }
+
+    .about-simple__info h2 {
+        font-size: 40px;
+    }
+
+    /* Направления */
+
+    .services {
+        padding: 70px 35px;
+    }
+
+    .service-info h3 {
+        font-size: 25px;
+    }
+
+    /* Форматы */
+
+    .formats {
+        padding: 70px 35px;
+    }
+
+    .format-item h3 {
+        font-size: 25px;
+    }
+
+    /* Преимущества */
+
+    .advantages {
+        padding: 70px 35px;
+    }
+
+    .advantages__container {
+        gap: 35px;
+    }
+
+    .advantages__photo img {
+        height: 430px;
+    }
+
+    .advantages__content h2 {
+        font-size: 34px;
+    }
+
+    /* Подвал */
+
+    .site-footer {
+        padding: 40px 35px 20px;
+    }
+
+}
+
+
+/* =========================================
+   ПЛАНШЕТЫ
+========================================= */
+
+@media (max-width: 800px) {
+
+    /* Общие настройки */
+
+    .container {
+        padding: 0 25px;
+    }
+
+    /* Первый экран */
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        min-height: auto;
+        padding: 55px 30px;
+    }
+
+    .hero__content {
+        max-width: 650px;
+    }
+
+    .hero__content h1 {
+        font-size: 44px;
+    }
+
+    .hero__content p {
+        font-size: 15px;
+    }
+
+    .hero__image {
+        max-width: 650px;
+    }
+
+    .hero__image img {
+        height: 380px;
+    }
+
+    /* О студии */
+
+    .about-simple {
+        padding: 60px 30px;
+    }
+
+    .about-simple__content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-simple__image img {
+        height: 380px;
+    }
+
+    .about-simple__info {
+        max-width: 650px;
+    }
+
+    .about-simple__info h2 {
+        font-size: 38px;
+    }
+
+    /* Направления */
+
+    .services {
+        padding: 60px 30px;
+    }
+
+    .services h2 {
+        font-size: 36px;
+    }
+
+    .services-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .service-item {
+        min-height: 260px;
+        padding: 25px 20px;
+    }
+
+    /* Форматы обучения */
+
+    .formats {
+        padding: 60px 30px;
+    }
+
+    .formats h2 {
+        font-size: 36px;
+    }
+
+    .formats-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .format-item {
+        min-height: 250px;
+        padding: 30px 20px;
+    }
+
+    /* Преимущества */
+
+    .advantages {
+        padding: 60px 30px;
+    }
+
+    .advantages__container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .advantages__photo img {
+        height: 380px;
+    }
+
+    .advantages__content h2 {
+        font-size: 34px;
+    }
+
+    /* Контактный блок */
+
+    .contact-section {
+        padding: 60px 30px;
+    }
+
+    .contact-content h2 {
+        font-size: 32px;
+    }
+
+    /* Подвал */
+
+    .site-footer {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 30px 20px;
+    }
+
+    .icons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .footer-nav {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+}
+
+
+/* =========================================
+   МОБИЛЬНЫЕ ТЕЛЕФОНЫ
+========================================= */
+
+@media (max-width: 560px) {
+
+    /* Первый экран */
+
+    .hero {
+        gap: 30px;
+        padding: 45px 20px;
+    }
+
+    .hero__subtitle {
+        margin-bottom: 18px;
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .hero__content h1 {
+        margin-bottom: 20px;
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .hero__content p {
+        margin-bottom: 25px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero__buttons {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero__buttons .btn {
+        padding: 14px 20px;
+    }
+
+    .hero__image img {
+        height: 280px;
+    }
+
+    .hero__image-caption {
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+
+    /* О студии */
+
+    .about-simple {
+        padding: 50px 20px;
+    }
+
+    .about-simple__label {
+        margin-bottom: 25px;
+        font-size: 10px;
+    }
+
+    .about-simple__content {
+        gap: 25px;
+    }
+
+    .about-simple__image img {
+        height: 290px;
+    }
+
+    .about-simple__info h2 {
+        font-size: 32px;
+    }
+
+    .about-simple__line {
+        margin: 20px 0;
+    }
+
+    .about-simple__info > p {
+        font-size: 13px;
+    }
+
+    .about-simple__directions {
+        margin-top: 25px;
+    }
+
+    .about-simple__directions p {
+        font-size: 12px;
+    }
+
+    /* Направления */
+
+    .services {
+        padding: 50px 20px;
+    }
+
+    .services__label {
+        font-size: 10px;
+    }
+
+    .services h2 {
+        font-size: 31px;
+    }
+
+    .services__description {
+        margin-bottom: 30px;
+        font-size: 14px;
+    }
+
+    .services-list {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .service-item {
+        min-height: auto;
+        padding: 25px 22px;
+    }
+
+    .service-info h3 {
+        margin: 18px 0 12px;
+        font-size: 26px;
+    }
+
+    .service-info p {
+        font-size: 13px;
+    }
+
+    /* Форматы обучения */
+
+    .formats {
+        padding: 50px 20px;
+    }
+
+    .formats__label {
+        font-size: 10px;
+    }
+
+    .formats h2 {
+        font-size: 31px;
+    }
+
+    .formats__description {
+        margin-bottom: 30px;
+        font-size: 14px;
+    }
+
+    .formats-list {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .format-item {
+        min-height: auto;
+        padding: 30px 22px;
+    }
+
+    .format-item h3 {
+        font-size: 26px;
+    }
+
+    .format-item p {
+        font-size: 13px;
+    }
+
+    /* Преимущества */
+
+    .advantages {
+        padding: 50px 20px;
+    }
+
+    .advantages__container {
+        gap: 25px;
+    }
+
+    .advantages__photo img {
+        height: 290px;
+    }
+
+    .advantages__content h2 {
+        font-size: 31px;
+    }
+
+    .advantages__intro {
+        font-size: 14px;
+    }
+
+    .advantage {
+        padding-left: 25px;
+    }
+
+    .advantage h3 {
+        font-size: 18px;
+    }
+
+    .advantage p {
+        font-size: 13px;
+    }
+
+    /* Контактный блок */
+
+    .contact-section {
+        padding: 50px 20px;
+    }
+
+    .contact-content h2 {
+        font-size: 29px;
+    }
+
+    .contact-content p {
+        font-size: 14px;
+    }
+
+    /* Подвал */
+
+    .site-footer {
+        gap: 25px;
+        padding: 35px 20px 20px;
+    }
+
+    .icons {
+        gap: 15px;
+    }
+
+    .icon-item {
+        font-size: 11px;
+    }
+
+    .footer-nav {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+
+    .footer-nav-item a {
+        font-size: 11px;
+    }
+
+    .footer-bottom {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =========================================
+   ОЧЕНЬ УЗКИЕ ЭКРАНЫ
+========================================= */
+
+@media (max-width: 360px) {
+
+    .hero__content h1 {
+        font-size: 32px;
+    }
+
+    .hero__image img {
+        height: 240px;
+    }
+
+    .about-simple__info h2 {
+        font-size: 29px;
+    }
+
+    .services h2,
+    .formats h2,
+    .advantages__content h2 {
+        font-size: 28px;
+    }
+
+    .service-info h3,
+    .format-item h3 {
+        font-size: 23px;
+    }
+
+    .footer-nav {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}

@@ -1,0 +1,874 @@
+
+/* ========================================
+   ОБЩИЕ СТИЛИ ВНУТРЕННИХ СТРАНИЦ
+======================================== */
+
+.page-label {
+    margin-bottom: 20px;
+    color: #642B3A;
+    font-family: "Второй", sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.service-catalog h2,
+.service-results h2,
+.service-formats h2,
+.service-application h2,
+.courses-audience h2,
+.courses-choice h2 {
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.services-page-hero .btn,
+.service-application .btn,
+.courses-hero .btn,
+.courses-choice .btn {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #642B3A;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: "Второй", sans-serif;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   СТРАНИЦА УСЛУГ
+======================================== */
+
+/* Первый экран */
+
+.services-page-hero {
+    padding: 80px 55px;
+    background: #F8F5F0;
+}
+
+.services-page-hero__content,
+.service-catalog__container,
+.service-results__container,
+.service-formats__container,
+.service-application__content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services-page-hero h1 {
+    max-width: 750px;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.services-page-hero p {
+    max-width: 750px;
+    margin: 20px 0 30px;
+    color: #686163;
+    font-family: "Второй", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* Каталог услуг */
+
+.service-catalog {
+    padding: 70px 55px;
+    background: #FFFFFF;
+}
+
+.service-catalog__description {
+    margin: 15px 0 35px;
+    color: #686163;
+    font-family: "Второй", sans-serif;
+    font-size: 15px;
+}
+
+.service-catalog__list,
+.service-formats__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.service-catalog__item,
+.service-formats__item {
+    min-width: 0;
+    padding: 25px;
+    background: #F8F5F0;
+    border: 1px solid #EDE5DB;
+}
+
+.service-catalog__number {
+    color: #A45D6D;
+    font-family: "Второй", sans-serif;
+    font-size: 12px;
+}
+
+.service-catalog__icon {
+    width: 45px;
+    height: 45px;
+    margin: 20px 0;
+    color: #642B3A;
+}
+
+.service-catalog__icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.service-catalog__item h3,
+.service-formats__item h3 {
+    color: #642B3A;
+    font-family: "Главный", sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.service-catalog__item p,
+.service-formats__item p {
+    margin: 15px 0 20px;
+    color: #686163;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.service-catalog__item a {
+    color: #642B3A;
+    font-family: "Второй", sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.service-catalog__item a:hover {
+    text-decoration: underline;
+}
+
+.service-catalog__link {
+    display: inline-block;
+    margin-top: 5px;
+}
+
+
+/* Результаты занятий */
+
+.service-results {
+    padding: 70px 55px;
+    background: #F8F5F0;
+}
+
+.service-results__content {
+    width: 100%;
+    max-width: 800px;
+    margin-top: 25px;
+    padding: 25px;
+    background: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.service-results__text p,
+.service-results__text li {
+    color: #686163;
+    font-family: "Второй", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.service-results__text ul {
+    padding-left: 20px;
+    margin-top: 18px;
+}
+
+.service-results__text li {
+    margin-bottom: 10px;
+}
+
+
+/* Форматы обучения */
+
+.service-formats {
+    padding: 70px 55px;
+    background: #FFFFFF;
+}
+
+.service-formats__list {
+    margin-top: 30px;
+}
+
+.service-formats__item h3 {
+    font-size: 26px;
+}
+
+.service-formats__item p {
+    margin-top: 10px;
+}
+
+
+/* Заявка */
+
+.service-application {
+    padding: 70px 55px;
+    background: #EDE5DB;
+}
+
+.service-application p {
+    max-width: 750px;
+    margin: 15px 0 25px;
+    color: #686163;
+    font-family: "Второй", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   СТРАНИЦА ДЛЯ КОГО ПОДХОДЯТ КУРСЫ
+======================================== */
+
+/* Первый экран */
+
+.courses-hero {
+    padding: 70px 55px;
+    background: #EDE5DB;
+}
+
+.courses-hero__content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.courses-hero h1 {
+    max-width: 700px;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.courses-hero p {
+    max-width: 850px;
+    margin: 20px 0 30px;
+    color: #686163;
+    font-family: "Второй", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* Карусель аудитории */
+
+.audience-slider {
+    margin-top: 40px;
+}
+
+.audience-slide {
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.audience-slide.active {
+    display: grid;
+}
+
+.audience-slide__image img {
+    display: block;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+}
+
+.audience-slide__content {
+    padding: 20px;
+}
+
+.audience-number {
+    display: block;
+    margin-bottom: 25px;
+    color: #642B3A;
+    font-family: "Второй", sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.audience-slide__content h3 {
+    margin-bottom: 20px;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.audience-slide__content p {
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.audience-slider__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.audience-dots,
+.audience-arrows {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.audience-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #FFFFFF;
+    cursor: pointer;
+}
+
+.audience-dot.active {
+    background: #642B3A;
+}
+
+.audience-arrow {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #642B3A;
+    border-radius: 50%;
+    background: transparent;
+    color: #642B3A;
+    font-family: "Второй", sans-serif;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.audience-arrow:hover {
+    background: #642B3A;
+    color: #FFFFFF;
+}
+
+
+/* Выбор направления */
+
+.courses-choice {
+    padding: 60px 55px;
+    background: #EDE5DB;
+}
+
+.courses-choice__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.courses-choice p {
+    max-width: 850px;
+    margin: 15px 0 25px;
+    color: #686163;
+    font-family: "Второй", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   СТРАНИЦА УПРАЖНЕНИЙ
+======================================== */
+
+/* Первый экран */
+
+.exercises-hero,
+.contacts-hero {
+    display: flex;
+    align-items: center;
+    min-height: 420px;
+    padding: 70px 8%;
+    background: #EDE5DB;
+}
+
+.exercises-hero__content {
+    max-width: 1300px;
+    width: 100%;
+}
+
+.exercises-hero h1,
+.contacts-hero h1 {
+    margin: 20px 0;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.exercises-hero h2 {
+    color: #642B3A;
+}
+
+.exercises-hero p,
+.contacts-hero p {
+    max-width: 1200px;
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.exercises-hero p:last-child {
+    color: #642B3A;
+}
+
+
+/* Каталог упражнений */
+
+.exercise-catalog {
+    padding: 80px 0;
+    background: #F8F5F0;
+}
+
+.exercise-catalog .section-heading h2 {
+    margin-bottom: 20px;
+}
+
+.exercise-catalog .section-heading p {
+    margin-top: 0;
+    line-height: 1.8;
+}
+
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.exercise-card {
+    min-width: 0;
+    background: #FFFFFF;
+    border: 1px solid #EDE5DB;
+}
+
+.exercise-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.exercise-card__content {
+    padding: 25px;
+}
+
+.exercise-number {
+    color: #642B3A;
+    font-family: "Второй", sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.exercise-card h3 {
+    margin: 12px 0;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.exercise-card__content > p {
+    margin-bottom: 18px;
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.exercise-card ol {
+    padding-left: 20px;
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.exercise-card li {
+    padding-left: 4px;
+    margin-bottom: 5px;
+}
+
+
+/* Заключительный блок */
+
+.exercise-note {
+    padding: 75px 8%;
+    background: #EDE5DB;
+}
+
+.exercise-note__container {
+    max-width: 1200px;
+    width: 100%;
+}
+
+.exercise-note h2 {
+    margin: 20px 0;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.exercise-note p {
+    max-width: 1200px;
+    width: 100%;
+    margin-bottom: 25px;
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   СТРАНИЦА КОНТАКТОВ
+======================================== */
+
+/* Информация о форматах */
+
+.contacts-info {
+    padding: 80px 0;
+    background: #F8F5F0;
+}
+
+.contacts-info__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.contact-card {
+    padding: 28px;
+    background: #FFFFFF;
+    border: 1px solid #EDE5DB;
+}
+
+.contact-card > span {
+    color: #642B3A;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.contact-card h3 {
+    margin: 18px 0 12px;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.contact-card p {
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Заголовок и текст блока форматов */
+
+.contacts-info .section-heading h2 {
+    color: #642B3A;
+    margin-bottom: 20px;
+}
+
+.contacts-info .section-heading p {
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.contacts-info .section-heading .page-label {
+    display: block;
+    margin-bottom: 24px;
+}
+
+
+/* Форма */
+
+.contacts-form-section {
+    padding: 80px 0;
+    background: #FFFFFF;
+}
+
+.contacts-form__container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+    gap: 60px;
+}
+
+.contacts-form__text h2 {
+    margin: 20px 0;
+    color: #421C28;
+    font-family: "Главный", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.contacts-form__text p {
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.contacts-form {
+    padding: 35px;
+    background: #F8F5F0;
+}
+
+.contacts-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contacts-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+}
+
+.contacts-form input,
+.contacts-form select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #D8C3C0;
+    background: #FFFFFF;
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.contacts-form input:focus,
+.contacts-form select:focus {
+    outline: 1px solid #642B3A;
+    border-color: #642B3A;
+}
+
+.contacts-form__button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.contacts-form .form-note {
+    margin-top: 16px;
+    color: #777071;
+    font-family: "Второй", sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.contacts-form .form-message {
+    margin-top: 15px;
+    color: #421C28;
+    font-family: "Второй", sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   АДАПТИВНОСТЬ
+======================================== */
+
+/* Планшеты */
+
+@media (max-width: 900px) {
+
+    .services-page-hero,
+    .service-catalog,
+    .service-results,
+    .service-formats,
+    .service-application,
+    .courses-hero,
+    .courses-audience,
+    .courses-choice {
+        padding: 50px 30px;
+    }
+
+    .service-catalog__list,
+    .service-formats__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-catalog__item:last-child,
+    .service-formats__item:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .services-page-hero h1,
+    .courses-hero h1 {
+        font-size: 38px;
+    }
+}
+
+
+/* Небольшие планшеты и телефоны */
+
+@media (max-width: 768px) {
+
+    .audience-slide.active {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .audience-slide__image img {
+        height: 280px;
+    }
+
+    .audience-slide__content {
+        padding: 10px 0;
+    }
+
+    .audience-slide__content h3 {
+        font-size: 25px;
+    }
+
+    .exercises-hero,
+    .contacts-hero {
+        min-height: 350px;
+        padding: 55px 25px;
+    }
+
+    .exercises-hero h1,
+    .contacts-hero h1 {
+        font-size: 34px;
+    }
+
+    .exercise-catalog,
+    .contacts-info,
+    .contacts-form-section {
+        padding: 55px 0;
+    }
+
+    .exercise-grid,
+    .contacts-info__grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .exercise-card img {
+        height: 230px;
+    }
+
+    .exercise-card__content {
+        padding: 22px;
+    }
+
+    .exercise-note {
+        padding: 55px 25px;
+    }
+
+    .exercise-note h2 {
+        font-size: 28px;
+    }
+
+    .contacts-form__container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contacts-form__text h2 {
+        font-size: 29px;
+    }
+
+    .contacts-form {
+        padding: 25px 20px;
+    }
+}
+
+
+/* Телефоны */
+
+@media (max-width: 600px) {
+
+    .services-page-hero,
+    .service-catalog,
+    .service-results,
+    .service-formats,
+    .service-application,
+    .courses-hero,
+    .courses-audience,
+    .courses-choice {
+        padding: 40px 20px;
+    }
+
+    .services-page-hero h1,
+    .courses-hero h1 {
+        font-size: 32px;
+    }
+
+    .service-catalog h2,
+    .service-results h2,
+    .service-formats h2,
+    .service-application h2,
+    .courses-audience h2,
+    .courses-choice h2 {
+        font-size: 29px;
+    }
+
+    .service-catalog__list,
+    .service-formats__list,
+    .courses-audience__list {
+        grid-template-columns: 1fr;
+    }
+
+    .service-catalog__item:last-child,
+    .service-formats__item:last-child {
+        grid-column: auto;
+    }
+
+    .service-results__content {
+        padding: 20px;
+    }
+
+    .courses-audience__item img {
+        height: 200px;
+    }
+
+    .services-page-hero h1 br {
+        display: none;
+    }
+}
+
+
+/* Маленькие телефоны */
+
+@media (max-width: 480px) {
+
+    .audience-slide__image img {
+        height: 230px;
+    }
+
+    .audience-slider__bottom {
+        margin-top: 20px;
+    }
+}

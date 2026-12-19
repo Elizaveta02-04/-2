@@ -1,0 +1,749 @@
+
+/* ==============================
+   ОСНОВНЫЕ ШРИФТЫ
+================================= */
+
+@font-face {
+    font-family: "Главный";
+    src: url("../font/aviso-kursiv-bold/Aviso Kursiv Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Второй";
+    src: url("../font/dihjauti-unicode/DihjautiUnicode-Regular_0.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/* ==============================
+   ОБЩИЕ НАСТРОЙКИ
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    background: #F8F5F0;
+    color: #302D2E;
+    font-family: "Второй", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Главный", sans-serif;
+    font-weight: 700;
+}
+
+p,
+a,
+button,
+span,
+label,
+input,
+textarea {
+    font-family: "Второй", sans-serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+
+/* ==============================
+   ШАПКА И НАВИГАЦИЯ
+================================= */
+
+.header {
+    position: relative;
+    z-index: 100;
+    width: 100%;
+    background-color: #642B3A;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1380px;
+    min-height: 108px;
+    margin: 0 auto;
+    padding: 0 55px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.logo__name {
+    color:  #EDE5DB;
+    font-family: "Главный", sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: 0.3px;
+}
+
+.logo__subtitle {
+    margin-top: 9px;
+    color: #EDE5DB;
+    font-size: 8px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+}
+
+.navigation__list {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.navigation__link {
+    position: relative;
+    display: inline-block;
+    color: #F8F5F0;
+    font-size: 11px;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navigation__link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 1px;
+    background-color: #D8C3C0;
+    transition: width 0.3s ease;
+}
+
+.navigation__link:hover {
+    color: #D8C3C0;
+}
+
+.navigation__link:hover::after,
+.navigation__link.active::after {
+    width: 100%;
+}
+
+.top-nav {
+    display: none;
+}
+
+
+/* ==============================
+   ПЕРВЫЙ ЭКРАН
+================================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 75px;
+    max-width: 1380px;
+    min-height: 620px;
+    margin: 0 auto;
+    padding: 85px 55px;
+    background: #F8F5F0;
+}
+
+.hero__content {
+    max-width: 570px;
+}
+
+.hero__subtitle {
+    display: block;
+    margin-bottom: 25px;
+    color: #A45D6D;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1.7;
+}
+
+.hero__content h1 {
+    margin-bottom: 25px;
+    color: #642B3A;
+    font-size: clamp(42px, 4.2vw, 58px);
+    line-height: 1.15;
+}
+
+.hero__content p {
+    max-width: 510px;
+    margin-bottom: 35px;
+    color: #686163;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.hero__buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.hero__buttons .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 25px;
+    background: #642B3A;
+    border: 1px solid #642B3A;
+    border-radius: 0;
+    color: #F8F5F0;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.hero__buttons .btn:hover {
+    background: #421C28;
+}
+
+.hero__buttons .btn span {
+    font-size: 16px;
+}
+
+.hero__link {
+    padding-bottom: 5px;
+    color: #642B3A;
+    font-size: 11px;
+    text-decoration: none;
+    border-bottom: 1px solid #F8F5F0;
+    transition: color 0.3s ease;
+}
+
+.hero__link:hover {
+    color: #A45D6D;
+}
+
+.hero__image {
+    position: relative;
+    width: 100%;
+}
+
+.hero__image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero__image-caption {
+    margin-top: 15px;
+    color: #A45D6D;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-align: right;
+}
+
+
+/* ==============================
+   О СТУДИИ
+================================= */
+
+.about-simple {
+    padding: 85px 55px;
+    background-color: #FFFFFF;
+}
+
+.about-simple__container {
+    max-width: 1380px;
+    margin: 0 auto;
+}
+
+.about-simple__label {
+    margin-bottom: 35px;
+    color: #642B3A;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.about-simple__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-simple__image img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.about-simple__info {
+    max-width: 520px;
+}
+
+.about-simple__info h2 {
+    margin: 0;
+    color: #421C28;
+    font-size: 46px;
+    line-height: 1.2;
+}
+
+.about-simple__line {
+    width: 50px;
+    height: 2px;
+    margin: 25px 0;
+    background-color: #642B3A;
+}
+
+.about-simple__info > p {
+    position: relative;
+    margin-bottom: 17px;
+    padding-left: 20px;
+    color: #302D2E;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about-simple__info > p::before {
+    content: "";
+    position: absolute;
+    top: 9px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    background-color: #642B3A;
+}
+
+.about-simple__directions {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #D8C3C0;
+}
+
+.about-simple__directions span {
+    color: #642B3A;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.about-simple__directions p {
+    margin-top: 10px;
+    color: #302D2E;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   ОБЩИЕ КНОПКИ
+================================= */
+
+.btn {
+    display: inline-block;
+    padding: 15px 29px;
+    background: #642B3A;
+    border: 1px solid #642B3A;
+    border-radius: 3px;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    background: #421C28;
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   НАПРАВЛЕНИЯ ЗАНЯТИЙ
+================================= */
+
+.services {
+    padding: 85px 55px;
+    background-color: #F8F5F0;
+}
+
+.services__container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.services__label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: #642B3A;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.services h2 {
+    max-width: 800px;
+    margin-bottom: 20px;
+    color: #421C28;
+    font-size: 42px;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.services__description {
+    max-width: 950px;
+    margin-bottom: 45px;
+    color: #686163;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.services-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1170px;
+    margin: 0 auto;
+}
+
+.service-item {
+    min-height: 280px;
+    padding: 30px 25px;
+    overflow: hidden;
+    background-color: #F8F5F0;
+    border: 1px solid #EDE5DB;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+    border-color: #D8C3C0;
+}
+
+.service-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 0;
+}
+
+.service-number {
+    color: #A45D6D;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.service-info h3 {
+    margin: 25px 0 15px;
+    color: #642B3A;
+    font-size: 29px;
+}
+
+.service-info p {
+    margin-bottom: 25px;
+    color: #686163;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.service-info a {
+    padding-bottom: 5px;
+    color: #642B3A;
+    font-size: 11px;
+    text-decoration: none;
+    border-bottom: 1px solid #D8C3C0;
+    transition: color 0.3s ease;
+}
+
+.service-info a:hover {
+    color: #A45D6D;
+}
+
+
+/* ==============================
+   ФОРМАТЫ ОБУЧЕНИЯ
+================================= */
+
+.formats {
+    padding: 85px 55px;
+    background-color: #FFFFFF;
+}
+
+.formats__container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.formats__label {
+    margin-bottom: 25px;
+    color: #642B3A;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.formats h2 {
+    max-width: 700px;
+    margin-bottom: 20px;
+    color: #421C28;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.formats__description {
+    margin-bottom: 45px;
+    color: #686163;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.formats-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.format-item {
+    min-height: 270px;
+    padding: 35px 28px;
+    background-color: #F8F5F0;
+    border: 1px solid #EDE5DB;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.format-item:hover {
+    transform: translateY(-5px);
+}
+
+.format-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 25px;
+    color: #642B3A;
+}
+
+.format-icon svg {
+    width: 52px;
+    height: 52px;
+}
+
+.format-item h3 {
+    margin-bottom: 15px;
+    color: #642B3A;
+    font-size: 29px;
+}
+
+.format-item p {
+    color: #686163;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   ПРЕИМУЩЕСТВА VOICELAB
+================================= */
+
+.advantages {
+    padding: 85px 55px;
+    background: #F8F5F0;
+}
+
+.advantages__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.advantages__photo img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.advantages__content {
+    text-align: left;
+}
+
+.advantages__content h2 {
+    margin-bottom: 20px;
+    color: #421C28;
+    font-size: 38px;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.advantages__intro {
+    margin-bottom: 25px;
+    color: #686163;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.advantage {
+    position: relative;
+    padding: 10px 0 10px 28px;
+}
+
+.advantage::before {
+    content: "+";
+    position: absolute;
+    top: 8px;
+    left: 0;
+    color: #642B3A;
+    font-size: 23px;
+}
+
+.advantage h3 {
+    margin-bottom: 5px;
+    color: #642B3A;
+    font-size: 20px;
+}
+
+.advantage p {
+    color: #686163;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   КОНТАКТНЫЙ БЛОК
+================================= */
+
+.contact-section {
+    padding: 75px 55px;
+    background: #421C28;
+    color: #F8F5F0;
+}
+
+.contact-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-content h2 {
+    margin-bottom: 20px;
+    font-size: 38px;
+}
+
+.contact-content p {
+    margin-bottom: 25px;
+    color: #D8C3C0;
+    line-height: 1.7;
+}
+
+.contact-content .btn {
+    background: #F8F5F0;
+    border-color: #F8F5F0;
+    color: #642B3A;
+}
+
+.contact-content .btn:hover {
+    background: #D8C3C0;
+}
+
+
+/* ==============================
+   ПОДВАЛ VOICELAB
+================================= */
+
+.site-footer {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+    gap: 35px;
+    padding: 45px 55px 20px;
+    background: #421C28;
+    color: #F8F5F0;
+    border-top: 1px solid #642B3A;
+}
+
+.icons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.icon-item {
+    color: #D8C3C0;
+    font-size: 12px;
+}
+
+.footer-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.footer-nav .col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-nav-item a {
+    color: #D8C3C0;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-nav-item a:hover {
+    color: #FFFFFF;
+}
+
+.footer-bottom {
+    grid-column: 1 / -1;
+    margin-top: 15px;
+    padding: 18px 0 0;
+    background: transparent;
+    border-top: 1px solid #642B3A;
+    color: #D8C3C0;
+    font-size: 12px;
+    text-align: center;
+}

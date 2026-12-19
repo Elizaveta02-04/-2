@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Контакты VoiceLab — студия голоса и речи в Нижнем Новгороде</title>
+    <meta name="description" content="Свяжитесь со студией VoiceLab, чтобы узнать о занятиях по развитию голоса, дикции и ораторского мастерства. Нижний Новгород, онлайн и очно.">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/media.css">
+    <link rel="stylesheet" href="../css/site-pages.css">
+    <link rel="stylesheet" href="../css/hamburger.css">
+</head>
+
+<body>
+
+<!-- ШАПКА -->
+<header class="header">
+    <div class="container header__container">
+
+        <a href="../index.html" class="logo">
+            <span class="logo__name">VoiceLab</span>
+            <span class="logo__subtitle">Студия голоса и речи</span>
+        </a>
+
+        <nav class="navigation">
+            <ul class="navigation__list">
+                <li><a href="../index.html" class="navigation__link">Главная</a></li>
+                <li><a href="services.html" class="navigation__link">Услуги</a></li>
+                <li><a href="courses.html" class="navigation__link">Для кого курсы</a></li>
+                <li><a href="exercises.html" class="navigation__link">Упражнения</a></li>
+                <li><a href="contacts.html" class="navigation__link active">Контакты</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<!-- МОБИЛЬНОЕ МЕНЮ -->
+<nav class="top-nav">
+
+    <a href="../index.html" class="logo">VoiceLab</a>
+
+    <input id="menu-toggle" type="checkbox">
+
+    <label class="menu-button-container" for="menu-toggle">
+        <div class="menu-button"></div>
+    </label>
+
+    <ul class="menu">
+        <li><a href="../index.html">Главная</a></li>
+        <li><a href="services.html">Услуги</a></li>
+        <li><a href="courses.html">Для кого курсы</a></li>
+        <li><a href="exercises.html">Упражнения</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+
+<nav class="top-nav">
+
+
+<!-- ПЕРВЫЙ ЭКРАН -->
+<section class="contacts-hero">
+
+    <div class="contacts-hero__content">
+
+        <span class="page-label">VOICELAB · СВЯЗЬ СО СТУДИЕЙ</span>
+
+        <h1>Давайте обсудим ваши задачи</h1>
+
+        <p>
+            Хотите увереннее выступать, улучшить дикцию или научиться
+            управлять своим голосом? Оставьте заявку, чтобы узнать
+            подробнее о занятиях и форматах обучения.
+        </p>
+
+        <a href="#contact-form" class="btn">Оставить заявку</a>
+
+    </div>
+
+</section>
+
+
+<!-- ИНФОРМАЦИЯ О СТУДИИ -->
+<section class="contacts-info">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="page-label">КАК ПРОХОДИТ ОБУЧЕНИЕ</span>
+            <h2>Выберите удобный формат</h2>
+            <p>
+                Занятия VoiceLab предполагают очный и дистанционный
+                форматы обучения.
+            </p>
+        </div>
+
+        <div class="contacts-info__grid">
+
+            <article class="contact-card">
+                <span>01</span>
+                <h3>Очные занятия</h3>
+                <p>
+                    Практика голоса и речи в студийном формате.
+                    Место проведения занятий уточняется при записи.
+                </p>
+            </article>
+
+            <article class="contact-card">
+                <span>02</span>
+                <h3>Онлайн-занятия</h3>
+                <p>
+                    Дистанционный формат обучения, который позволяет
+                    заниматься независимо от местоположения.
+                </p>
+            </article>
+
+            <article class="contact-card">
+                <span>03</span>
+                <h3>Индивидуальный подход</h3>
+                <p>
+                    Направление занятий подбирается с учётом
+                    целей и задач участника.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ФОРМА ЗАЯВКИ -->
+<section class="contacts-form-section" id="contact-form">
+
+    <div class="container contacts-form__container">
+
+        <div class="contacts-form__text">
+
+            <span class="page-label">ЗАЯВКА</span>
+
+            <h2>Расскажите, чему хотите научиться</h2>
+
+            <p>
+                Заполните небольшую форму. Укажите направление
+                и удобный формат занятий.
+            </p>
+
+        </div>
+
+        <form class="contacts-form" data-demo-form>
+
+            <div class="form-group">
+                <label for="contact-name">Ваше имя</label>
+                <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Введите имя"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contact-phone">Номер телефона</label>
+                <input
+                    type="tel"
+                    id="contact-phone"
+                    name="phone"
+                    placeholder="+7 (___) ___-__-__"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contact-direction">Направление занятий</label>
+                <select id="contact-direction" name="direction" required>
+                    <option value="">Выберите направление</option>
+                    <option value="Ораторское мастерство">Ораторское мастерство</option>
+                    <option value="Постановка голоса">Постановка голоса</option>
+                    <option value="Техника речи и дикция">Техника речи и дикция</option>
+                    <option value="Индивидуальные занятия">Индивидуальные занятия</option>
+                    <option value="Пока не определился">Пока не определился</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="contact-format">Формат обучения</label>
+                <select id="contact-format" name="format" required>
+                    <option value="">Выберите формат</option>
+                    <option value="Очный">Очный</option>
+                    <option value="Онлайн">Онлайн</option>
+                    <option value="Пока не определился">Пока не определился</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn contacts-form__button">
+                Отправить заявку
+            </button>
+
+            <p class="form-note">
+                Нажимая на кнопку, вы отправляете демонстрационную заявку.
+                Реальная отправка будет доступна после подключения серверной обработки.
+            </p>
+
+            <div class="form-message" aria-live="polite"></div>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ПОДВАЛ -->
+<footer class="site-footer">
+
+    <div class="icons">
+        <a class="footer-logo" href="../index.html">VoiceLab</a>
+        <span class="icon-item">Студия голоса и речи</span>
+        <span class="icon-item">Нижний Новгород</span>
+    </div>
+
+    <div class="footer-nav">
+
+        <div class="col">
+            <div class="footer-nav-item">
+                <a href="../index.html">Главная</a>
+            </div>
+            <div class="footer-nav-item">
+                <a href="services.html">Услуги</a>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="footer-nav-item">
+                <a href="courses.html">Для кого курсы</a>
+            </div>
+            <div class="footer-nav-item">
+                <a href="exercises.html">Упражнения</a>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="footer-nav-item">
+                <a href="contacts.html">Контакты</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 VoiceLab. Нижний Новгород.
+    </div>
+
+</footer>
+
+<script src="../js/site.js" defer></script>
+
+</body>
+</html>
