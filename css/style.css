@@ -77,12 +77,11 @@ img {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
     width: 100%;
-    max-width: 1500px;
     min-height: 108px;
-    margin: 0 auto;
-    padding: 0 40px;
+    margin: 0;
+    padding: 0 5%;
+    gap: 40px;
 }
 
 .logo {
