@@ -85,11 +85,11 @@ img {
     align-items: center;
     justify-content: space-between;
     gap: 40px;
-    max-width: 1380px;
+    width: 100%;
+    max-width: 1500px;
     min-height: 108px;
     margin: 0 auto;
-    padding: 0 55px;
-     width: 100%;
+    padding: 0 40px;
 }
 
 .logo {
